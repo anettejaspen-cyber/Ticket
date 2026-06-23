@@ -1,0 +1,6 @@
+{
+  "name": "Event Ticketing System",
+  "description": "A secure, modern full-stack event ticketing platform with automated QR generation and a mobile worker validation portal supporting camera-based scanning and success/failure audio alerts.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
